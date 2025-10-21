@@ -1,0 +1,18 @@
+body{
+    margin:0;
+    padding:0;
+    font-family:sans-serif;
+    color:white;
+    text-align: center;
+    font-size: 160%;
+    background-image: url(background.jpg);
+    background-size:contain; /* fits whole image*/
+    background-position: center;
+    background-repeat: no-repeat;
+}
+#poem {
+    padding: 5rem 2rem;
+    background-color: rgba(0, 0, 0, 0.5); /* dark overlay for readability */
+    display: inline-block;
+    border: radius 15px;
+}
